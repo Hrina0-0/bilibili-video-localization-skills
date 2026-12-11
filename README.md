@@ -20,6 +20,24 @@ youtube-download  →  cover-localization  →  subtitle-localization  →  vide
      下载原片             换中文封面             翻中文字幕               写投稿文案
 ```
 
+## 一键复制提示词
+
+懒得研究安装步骤？把下面这段完整复制给你本地的 agent 就行：
+
+```
+我要做海外音乐视频（YouTube，日/韩/英）的中文本地化：下载原片、换中文封面、翻中文字幕、写 B 站投稿标题标签。
+
+这套 skill 在 https://github.com/Hrina0-0/bilibili-video-localization-skills ，请帮我装上：
+
+1. 下载 Releases 里的最新 bilibili-video-localization-skills-v*.zip（或 git clone 上面这个仓库）
+2. 把里面 skills/ 下用得到的目录复制进你的技能目录（Claude Code 常见写法是 ~/.claude/skills/，其他客户端按各自的文档，以你实际用的客户端为准）
+3. 检查每个 SKILL.md 的 frontmatter 能正常解析
+
+装完告诉我装了哪几个 skill，然后问我这次要做哪一步：下载 / 封面 / 字幕 / 标题标签。
+```
+
+另外还有「已经装好了直接开工」和「只想下载」两个更短的版本，都写在 [PROMPT.md](PROMPT.md)（英文版 [PROMPT.en.md](PROMPT.en.md)）。
+
 ## 安装
 
 ### 方式一：下载打包好的 zip
@@ -71,6 +89,8 @@ agent 会根据 `SKILL.md` 里的 description 自动选对应 skill。
 bilibili-video-localization-skills/
 ├── README.md
 ├── README.en.md
+├── PROMPT.md              # 一键复制的提示词
+├── PROMPT.en.md
 ├── LICENSE
 └── skills/
     ├── cover-localization/

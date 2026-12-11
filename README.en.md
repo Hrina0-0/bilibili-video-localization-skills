@@ -20,6 +20,27 @@ youtube-download  →  cover-localization  →  subtitle-localization  →  vide
     download source      Chinese cover        Chinese subtitles         write the copy
 ```
 
+## One-shot prompt
+
+Don't want to work out the install yourself? Copy this block into your local agent:
+
+```
+I want to localize overseas music videos (YouTube, Japanese/Korean/English) into Chinese:
+download the source, localize the thumbnail, translate the subtitles, and write the Bilibili
+title and tags.
+
+The skills live at https://github.com/Hrina0-0/bilibili-video-localization-skills — please install them:
+
+1. Download the latest bilibili-video-localization-skills-v*.zip from Releases (or git clone the repo above)
+2. Copy the skill directories you need out of skills/ into your skills directory
+   (Claude Code commonly uses ~/.claude/skills/; for other clients follow their own docs — use the one you actually have)
+3. Check that each SKILL.md frontmatter parses
+
+Tell me which skills you installed, then ask me which step I want: download / thumbnail / subtitles / metadata.
+```
+
+Two shorter variants ("already installed, get to work" and "download only") are in [PROMPT.md](PROMPT.md) (English: [PROMPT.en.md](PROMPT.en.md)).
+
 ## Install
 
 ### Option 1: download the packaged zip
@@ -71,6 +92,8 @@ You can also skip the skill mechanism entirely: paste the contents of `skills/<s
 bilibili-video-localization-skills/
 ├── README.md
 ├── README.en.md
+├── PROMPT.md              # copy-paste prompts
+├── PROMPT.en.md
 ├── LICENSE
 └── skills/
     ├── cover-localization/
