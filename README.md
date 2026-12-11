@@ -44,13 +44,13 @@ Copy-Item -Recurse bilibili-video-localization-skills\skills\<skill-name> $env:U
 
 ### 常见客户端的技能目录
 
-| 客户端 | 技能目录 |
+| 客户端 | 常见技能目录（以该客户端文档为准） |
 | --- | --- |
-| Claude Code | `~/.claude/skills/`（项目内为 `.claude/skills/`） |
+| Claude Code | `~/.claude/skills/`（项目内 `.claude/skills/`） |
 | Cursor | `~/.cursor/skills/` 或项目内 `.cursor/skills/` |
 | OpenClaw / Dify / LangChain | 各自的技能 / 提示词导入目录 |
 
-客户端不同、目录名不同也无所谓：只要 agent 能读到 `SKILL.md`，就能用。
+各家客户端的技能目录并不统一，上表是常见写法而不是保证，具体路径以你所用客户端的文档为准。目录名不同也无所谓：只要 agent 能读到 `SKILL.md`，就能用。
 
 ## 用法
 

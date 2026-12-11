@@ -44,13 +44,13 @@ Copy-Item -Recurse bilibili-video-localization-skills\skills\<skill-name> $env:U
 
 ### Common skills directories
 
-| client | skills directory |
+| client | common skills directory (check your client's docs) |
 | --- | --- |
-| Claude Code | `~/.claude/skills/` (project-local: `.claude/skills/`) |
+| Claude Code | `~/.claude/skills/` (project-local `.claude/skills/`) |
 | Cursor | `~/.cursor/skills/` or project-local `.cursor/skills/` |
 | OpenClaw / Dify / LangChain | whatever their skill / prompt import directory is |
 
-The exact path differs per client and does not matter much: as long as the agent can read `SKILL.md`, it works.
+Clients do not agree on one standard path — the table above lists common conventions, not guarantees. Check the docs of the client you actually use. The exact path does not matter much: as long as the agent can read `SKILL.md`, it works.
 
 ## Usage
 
