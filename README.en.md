@@ -24,7 +24,7 @@ youtube-download  →  cover-localization  →  subtitle-localization  →  vide
 
 ### Option 1: download the packaged zip
 
-Grab `bilibili-video-localization-skills-v1.0.0.zip` from the Releases page, unzip it, and copy the directories under `skills/` into your client's skills folder.
+Grab the latest `bilibili-video-localization-skills-v*.zip` from the Releases page (the version number follows the release — take the newest one), unzip it, and copy the directories under `skills/` into your client's skills folder.
 
 ### Option 2: clone
 

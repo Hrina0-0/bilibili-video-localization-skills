@@ -24,7 +24,7 @@ youtube-download  →  cover-localization  →  subtitle-localization  →  vide
 
 ### 方式一：下载打包好的 zip
 
-Releases 页下载 `bilibili-video-localization-skills-v1.0.0.zip`，解压后把 `skills/` 下的目录放进你的 agent 技能目录。
+Releases 页下载最新的 `bilibili-video-localization-skills-v*.zip`（版本号跟着 Release 走，取最新的那个），解压后把 `skills/` 下的目录放进你的 agent 技能目录。
 
 ### 方式二：直接 clone
 
